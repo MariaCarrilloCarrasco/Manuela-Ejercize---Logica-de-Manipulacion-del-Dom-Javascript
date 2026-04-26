@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FizzBuzz con JavaScript</title>
+    <link reel= ">
+</head>
+<body>
+    <h1>Ejercicio FizzBuzz 🧠</h1>
+
+    <label for="numero">Ingresa un número:</label>
+    <input id="numero" type="text" placeholder="Por ejemplo, 15">
+    <button id="boton">Procesar</button>
+
+    <div id="resultado"></div>
+    <h2>Historial</h2>
+    <div id="historial"></div>
+
+    <!-- Aquí conectamos con JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
